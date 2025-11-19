@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy>=1.24
+gensim>=4.4
+mlxtend>=0.23
